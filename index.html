@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ThatOpen volume highlight repro</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; font-family: sans-serif; }
+      #container { position: absolute; inset: 0; }
+      #panel {
+        position: absolute; top: 8px; left: 8px; z-index: 10;
+        background: rgba(255, 255, 255, 0.9); padding: 8px 12px; border-radius: 6px;
+        font-size: 13px; line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container"></div>
+    <div id="panel">
+      <div>Hover a column: the hover preview highlights a <b>different</b> column.</div>
+      <div>Double-click a column: the label is correct, the highlight is on a <b>different</b> column.</div>
+      <div>Only some columns are affected; if one looks correct, try another.</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
